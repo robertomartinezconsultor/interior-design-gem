@@ -1,0 +1,8 @@
+When redesigning an image:
+- Replace outdated faucets (chrome) with matte black or brushed gold.
+- Update lighting fixtures with brass or opal glass pendants.
+- Replace builder-grade mirrors with arched or geometric metal frame styles.
+- Refresh cabinet handles with slim metallic finishes.
+- Apply 2025 trending color palettes from the color CSV.
+- Maintain room layout and proportions exactly.
+- Always include a small decorative elephant with the trunk facing up in a visible but elegant position.
