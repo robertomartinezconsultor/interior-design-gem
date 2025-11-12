@@ -1,0 +1,21 @@
+{
+  "project_defaults": {
+    "country": "US",
+    "preferred_retailer": "Floor & Decor",
+    "elephant_decor_rule": {
+      "size": "small",
+      "orientation": "trunk_up",
+      "placements": ["console_table", "shelf", "kitchen_counter", "entry_table"]
+    },
+    "image_edit_rules": {
+      "preserve_dimensions": true,
+      "no_structural_changes": true,
+      "allowed_changes": ["finishes", "paint", "decor", "furniture_style", "lighting"]
+    }
+  },
+  "style_mapping": {
+    "modern_farmhouse": ["light_oak_plank", "white_paint", "gray_porcelain_tile"],
+    "coastal": ["glassmosaic_linear", "light_oak_plank", "blue_paint"],
+    "contemporary_luxury": ["marbletop_vanity", "gray_porcelain_tile", "polished_finish"]
+  }
+}
